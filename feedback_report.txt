@@ -1,0 +1,10 @@
+AI DANCE COACH - FEEDBACK REPORT
+========================================
+Dancer          : Trainee 1
+Overall score   : 69.4 / 100
+Fix first       : left elbow (mean deviation 41.4 deg)
+Hardest section : 20-22 s (score 44.2, mostly right elbow)
+Timing          : 0.00 s on time (correlation 0.22, low reliability)
+Practice plan   : 1) drill the hardest section in slow motion, 2) focus on the flagged joint,
+                  3) re-film and compare the score next week.
+----------------------------------------
